@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
 
-namespace Tuan05_Bai03_5._7
+namespace QLSinhVien.DAL
 {
     public class AppDbContext : DbContext
     {
@@ -15,7 +15,7 @@ namespace Tuan05_Bai03_5._7
             DbContextOptionsBuilder optionsBuilder)
         {
             optionsBuilder.UseSqlServer(
-                @"Server=localhost;Database=QuanLySinhVien_Bai03;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;"
+                @"Server=localhost;Database=QuanLySinhVien_Bai07;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;"
             );
         }
     }

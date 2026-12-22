@@ -4,17 +4,19 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace EFC
+namespace QLSinhVien.DAL
 {
-    public class Student
+    public class Student2
     {
         public int Id { get; set; }
+
         public string FullName { get; set; } = string.Empty;
-        public double Grade { get; set; }
+
+        public double Score { get; set; }
 
         public override string ToString()
         {
-            return $"{Id} - {FullName} - {Grade}";
+            return $"{Id} - {FullName} - {Score}";
         }
     }
 }
